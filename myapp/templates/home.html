@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/style.css '%}">
+    <!-- <link rel="stylesheet" href="{% static 'images'%}"> -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <h2>This is my home page</h2>
+    <a href="{% url 'my_home'%}" class="">Home</a>
+    <a href="{% url 'my_contact'%}" class="">Contact</a>
+    <a href="{% url 'my_gallery'%}" class="">Gallery</a>
+    <a href="{% url 'my_aboutus'%}" class="">About Us</a>
+    <a href="{% url 'my_services'%}" class="">Services</a>
+
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ullam quas quo nulla molestias nisi harum asperiores minus expedita minima corporis ab, mollitia, aliquam optio, commodi soluta! Eveniet quas tenetur dolorem?</p>
+    <img src="{% static 'images/star.png'%}" alt="">
+</body>
+</html>

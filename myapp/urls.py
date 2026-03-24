@@ -1,0 +1,14 @@
+from django.urls import path
+from myapp import views
+
+
+
+urlpatterns=[
+    path('',views.home,name='my_home'),
+    path('about/',views.about,name='my_aboutus'),
+    path('contact/',views.contact,name='my_contact'),
+    path('gallery/',views.gallery,name='my_gallery'),
+    path('services/',views.services,name='my_services')
+
+
+]
